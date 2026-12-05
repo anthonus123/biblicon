@@ -10,7 +10,7 @@ const FATHERS = [
  [/^chrys\b|^chrysostom|^chyrs\b/i,        'St John Chrysostom',        10],
  [/^cyril of alexandria|^cyril\b/i,        'St Cyril of Alexandria',     9],
  [/^basil\b/i,                             'St Basil the Great',         9],
- [/^nyssen|gregory of nyssa/i,             'St Gregory of Nyssa',        9],
+ [/^nyssen|gregory of nyssa|^greg(ory|\.)?\s*nyss/i, 'St Gregory of Nyssa', 9],
  [/^naz\b|gregory nazianzen/i,             'St Gregory the Theologian',  9],
  [/^damas(cenus|\.)/i,                     'St John of Damascus',        9],
  [/^athanas/i,                             'St Athanasius the Great',    9],
@@ -20,7 +20,11 @@ const FATHERS = [
  [/^hilary\b|^hil\./i,                     'St Hilary of Poitiers',      7],
  [/^ambrose\b/i,                           'St Ambrose of Milan',        7],
  [/^leo\b/i,                               'St Leo the Great',           7],
- [/^greg(ory|\.)\b/i,                      'St Gregory the Dialogist',   7],
+ // "Greg., Hom. in Ev." and bare "Greg." are how the Matthew, Mark and John volumes name him.
+ // The old pattern /^greg(ory|\.)\b/ never matched those: \b after a period needs a word
+ // character next, so only Luke's "Gregory" got through (fixed 2026-12-04). Nyssa's
+ // "Gregory Nyss." / "Greg. Nyss." are claimed by the line above first.
+ [/^greg(ory)?\b/i,                         'St Gregory the Dialogist',   7],
  [/^cyprian\b/i,                           'St Cyprian of Carthage',     7],
  [/^chrysol|^chrysologus/i,                'St Peter Chrysologus',       6],
  [/^bede\b/i,                              'St Bede',                    6],
