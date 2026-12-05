@@ -833,7 +833,7 @@ module.exports={
  ["Verse 27 above", "δὸς αὐτοῖς ἀντὶ ἐμοῦ καὶ σοῦ: give unto them for me and thee, the line just over the picture.", "47%", "50%"],
  ["The collectors", "Five bearded men, the foremost with his hand held out: they that received tribute money.", "58%", "23%"],
  ["Peter", "Haloed, grey-haired, with a short beard: Doth not your master pay tribute?", "56%", "34%"],
- ["Christ and the apostles", "A haloed figure in blue and gold turned to four apostles under a tree.", "57%", "43%"],
+ ["Christ and the apostles", "A haloed figure in blue and gold turned to three apostles under a tree.", "57%", "43%"],
  ["At the house", "Christ in blue and gold meets Peter before a gateway and a red-roofed house: Jesus prevented him.", "59%", "64%"],
  ["Chapter 18 below", "The next chapter opens under the picture; no fish is painted anywhere.", "69%", "50%"],
 ],

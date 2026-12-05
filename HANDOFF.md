@@ -7693,6 +7693,8 @@ converging as of 2026-09-27g/h).
        note's "fol. 171" meant this verso). After 3:15. Serpent on a golden pole, a haloed figure
        with a rod, two haloed men (old in red, young in gold), a golden cross. **No figure is named**
        (unlettered); Omont pl. 148 calls it the brazen serpent beside the Son of man lifted up.
+  Correction after the advisor's recount, same day: fol. 35r has three apostles beside Christ
+  before the tree, not four (five haloes in all with Peter and Christ); reading and marker fixed.
   Raw pages copied to `src/tools/raw/gallica_gr74/fol{35r,44r,79v,171v}.jpg` (gitignored).
   Focus: 59, 60, 47, 70. Two title markers were dropped because `assemble.js` clamps markers to
   9-92% and the top-margin titles sit at 4-5%; the readings still quote them.
