@@ -239,4 +239,12 @@ module.exports={
   "servant": [
     "GALLICA:Grec 74 fol 37r",
   ],
+
+// ---- Paris gr. 74, whole folios from Gallica: the four medium matches (2026-12-04; see HANDOFF) ----
+  "tax17": [
+    "GALLICA:Grec 74 fol 35r",
+  ],
+  "caesar22": [
+    "GALLICA:Grec 74 fol 44r",
+  ],
 };

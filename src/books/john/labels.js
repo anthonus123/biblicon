@@ -83,4 +83,7 @@ module.exports={
 "GALLICA:Grec 74 fol 175r":"The Nobleman's Son — Paris Gospels gr. 74, 11th c.",
 "GALLICA:Grec 74 fol 191r":"Martha and Mary Go Out to Christ — Paris Gospels gr. 74, 11th c.",
 "GALLICA:Grec 74 fol 210r":"Christ Among the Ten, the Doors Being Shut — Paris Gospels gr. 74, 11th c.",
+
+// ---- Paris gr. 74, whole folios from Gallica: the four medium matches (2026-12-04; see HANDOFF) ----
+"GALLICA:Grec 74 fol 171v":"The Serpent Lifted Up and the Cross — Paris Gospels gr. 74, 11th c.",
 };

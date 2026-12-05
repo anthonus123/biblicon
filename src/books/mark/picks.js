@@ -212,4 +212,9 @@ module.exports={
   "vineyard": [
     "GALLICA:Grec 74 fol 89v",
   ],
+
+// ---- Paris gr. 74, whole folios from Gallica: the four medium matches (2026-12-04; see HANDOFF) ----
+  "deafmute": [
+    "GALLICA:Grec 74 fol 79v",
+  ],
 };

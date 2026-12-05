@@ -95,4 +95,7 @@ module.exports={
 "GALLICA:Grec 74 fol 83r":"The Boy with the Dumb Spirit — Paris Gospels gr. 74, 11th c.",
 "GALLICA:Grec 74 fol 87r":"Blind Bartimaeus — Paris Gospels gr. 74, 11th c.",
 "GALLICA:Grec 74 fol 89v":"The Wicked Husbandmen — Paris Gospels gr. 74, 11th c.",
+
+// ---- Paris gr. 74, whole folios from Gallica: the four medium matches (2026-12-04; see HANDOFF) ----
+"GALLICA:Grec 74 fol 79v":"The Healing of the Deaf and Dumb Man — Paris Gospels gr. 74, 11th c.",
 };

@@ -827,4 +827,25 @@ module.exports={
  ["Christ", "With two apostles, turned toward a crowd.", "67%", "22%"],
  ["The crowd", "Unhaloed; perhaps the multitudes of 19:2.", "67%", "32%"],
 ],
+
+// ---- Paris gr. 74, whole folios from Gallica: the four medium matches (2026-12-04; see HANDOFF) ----
+"GALLICA:Grec 74 fol 35r":[
+ ["Verse 27 above", "δὸς αὐτοῖς ἀντὶ ἐμοῦ καὶ σοῦ: give unto them for me and thee, the line just over the picture.", "47%", "50%"],
+ ["The collectors", "Five bearded men, the foremost with his hand held out: they that received tribute money.", "58%", "23%"],
+ ["Peter", "Haloed, grey-haired, with a short beard: Doth not your master pay tribute?", "56%", "34%"],
+ ["Christ and the apostles", "A haloed figure in blue and gold turned to four apostles under a tree.", "57%", "43%"],
+ ["At the house", "Christ in blue and gold meets Peter before a gateway and a red-roofed house: Jesus prevented him.", "59%", "64%"],
+ ["Chapter 18 below", "The next chapter opens under the picture; no fish is painted anywhere.", "69%", "50%"],
+],
+
+"GALLICA:Grec 74 fol 44r":[
+ ["Verse 22 above", "καὶ ἀφέντες αὐτὸν ἀπῆλθον: and left him, and went their way.", "49%", "50%"],
+ ["Three apostles", "Haloed, standing behind Christ.", "58%", "26%"],
+ ["Christ", "Haloed, seated on a cushioned seat.", "60%", "36%"],
+ ["The penny", "A small gold disc held up between finger and thumb: they brought unto him a penny.", "56%", "40%"],
+ ["The Pharisees' disciples", "Bearded men in long robes, the foremost in red.", "60%", "46%"],
+ ["The Herodians", "Two young men in gilded armour with round red shields, one with a spear.", "59%", "55%"],
+ ["Verse 23 below", "The Sadducees come next, under the picture.", "70%", "50%"],
+],
+
 };

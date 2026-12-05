@@ -3047,5 +3047,57 @@
   "credit": "Source gallica.bnf.fr / BnF",
   "desc": "Paris, Bibliothèque nationale de France, grec 74 (Gospels), fol. 210r",
   "focus": 47
+ },
+ "GALLICA:Grec 74 fol 35r": {
+  "source": "gallica",
+  "url": "https://gallica.bnf.fr/ark:/12148/btv1b105494556",
+  "page": "https://gallica.bnf.fr/ark:/12148/btv1b105494556",
+  "w": 1024,
+  "h": 1252,
+  "license": "Public domain",
+  "artist": "Byzantine illuminator",
+  "date": "11th century",
+  "credit": "Source gallica.bnf.fr / BnF",
+  "desc": "Paris, Bibliothèque nationale de France, grec 74 (Gospels), fol. 35r",
+  "focus": 59
+ },
+ "GALLICA:Grec 74 fol 44r": {
+  "source": "gallica",
+  "url": "https://gallica.bnf.fr/ark:/12148/btv1b105494556",
+  "page": "https://gallica.bnf.fr/ark:/12148/btv1b105494556",
+  "w": 1024,
+  "h": 1283,
+  "license": "Public domain",
+  "artist": "Byzantine illuminator",
+  "date": "11th century",
+  "credit": "Source gallica.bnf.fr / BnF",
+  "desc": "Paris, Bibliothèque nationale de France, grec 74 (Gospels), fol. 44r",
+  "focus": 60
+ },
+ "GALLICA:Grec 74 fol 79v": {
+  "source": "gallica",
+  "url": "https://gallica.bnf.fr/ark:/12148/btv1b105494556",
+  "page": "https://gallica.bnf.fr/ark:/12148/btv1b105494556",
+  "w": 1024,
+  "h": 1295,
+  "license": "Public domain",
+  "artist": "Byzantine illuminator",
+  "date": "11th century",
+  "credit": "Source gallica.bnf.fr / BnF",
+  "desc": "Paris, Bibliothèque nationale de France, grec 74 (Gospels), fol. 79v",
+  "focus": 47
+ },
+ "GALLICA:Grec 74 fol 171v": {
+  "source": "gallica",
+  "url": "https://gallica.bnf.fr/ark:/12148/btv1b105494556",
+  "page": "https://gallica.bnf.fr/ark:/12148/btv1b105494556",
+  "w": 1024,
+  "h": 1331,
+  "license": "Public domain",
+  "artist": "Byzantine illuminator",
+  "date": "11th century",
+  "credit": "Source gallica.bnf.fr / BnF",
+  "desc": "Paris, Bibliothèque nationale de France, grec 74 (Gospels), fol. 171v",
+  "focus": 70
  }
 }

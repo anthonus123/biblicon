@@ -129,4 +129,8 @@ module.exports={
 // ---- Paris gr. 74, whole folios from Gallica (2026-12-03; see HANDOFF) ----
 "GALLICA:Grec 74 fol 34v":"The Healing of the Lunatick Boy — Paris Gospels gr. 74, 11th c.",
 "GALLICA:Grec 74 fol 37r":"The Unforgiving Servant — Paris Gospels gr. 74, 11th c.",
+
+// ---- Paris gr. 74, whole folios from Gallica: the four medium matches (2026-12-04; see HANDOFF) ----
+"GALLICA:Grec 74 fol 35r":"The Temple Tax at Capernaum — Paris Gospels gr. 74, 11th c.",
+"GALLICA:Grec 74 fol 44r":"The Tribute Money — Paris Gospels gr. 74, 11th c.",
 };

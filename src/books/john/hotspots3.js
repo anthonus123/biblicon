@@ -742,4 +742,15 @@ module.exports={
  ["Five more", "On the right: ten in all, Thomas absent.", "47%", "61%"],
  ["Verse 24 below", "Θωμᾶς δέ: But Thomas was not with them.", "59%", "24%"],
 ],
+
+// ---- Paris gr. 74, whole folios from Gallica: the four medium matches (2026-12-04; see HANDOFF) ----
+"GALLICA:Grec 74 fol 171v":[
+ ["Verse 14 above", "καὶ καθὼς Μωσῆς ὕψωσε τὸν ὄφιν ἐν τῇ ἐρήμῳ: And as Moses lifted up the serpent in the wilderness.", "54.5%", "50%"],
+ ["Verse 15 above", "ἀλλ᾽ ἔχῃ ζωὴν αἰώνιον: but have eternal life, the last words over the picture.", "59%", "55%"],
+ ["The figure with the rod", "Haloed, in blue over gold, pointing a long rod at the serpent. Not lettered.", "71%", "34%"],
+ ["The serpent", "Scaled, hung over the top of a golden pole: the serpent in the wilderness.", "65%", "42%"],
+ ["Two haloed men", "An old grey-bearded man in red and a young beardless man in gold. Neither is named.", "71%", "54%"],
+ ["The Cross", "Golden, red at its foot: even so must the Son of man be lifted up.", "68%", "75%"],
+],
+
 };

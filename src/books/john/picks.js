@@ -172,4 +172,9 @@ module.exports={
   "doorsshut": [
     "GALLICA:Grec 74 fol 210r",
   ],
+
+// ---- Paris gr. 74, whole folios from Gallica: the four medium matches (2026-12-04; see HANDOFF) ----
+  "nicodemus": [
+    "GALLICA:Grec 74 fol 171v",
+  ],
 };

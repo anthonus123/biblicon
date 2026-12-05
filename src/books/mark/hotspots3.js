@@ -886,4 +886,17 @@ module.exports={
  ["The group at the left", "One in a long gold robe among short tunics; nothing names them.", "47%", "30%"],
  ["Verse 12 below", "And they sought to lay hold on him.", "58%", "40%"],
 ],
+
+// ---- Paris gr. 74, whole folios from Gallica: the four medium matches (2026-12-04; see HANDOFF) ----
+"GALLICA:Grec 74 fol 79v":[
+ ["The healing in the text", "καὶ πτύσας ἥψατο τῆς γλώσσης αὐτοῦ: he spit, and touched his tongue.", "10%", "50%"],
+ ["Ephphatha", "Ἐφφαθά, a line further on: Be opened.", "16%", "56%"],
+ ["Verse 37 above", "καὶ τοὺς ἀλάλους λαλεῖν: and the dumb to speak, just over the picture.", "35%", "42%"],
+ ["Three apostles", "Haloed, behind Christ at the left.", "46%", "38%"],
+ ["Christ", "Haloed, his right hand raised.", "46%", "50%"],
+ ["The two young men", "In short tunics, red and dark: they bring unto him one that was deaf.", "48%", "61%"],
+ ["The crowd", "Bearded men in mantles and hoods: beyond measure astonished.", "47%", "73%"],
+ ["Chapter 8 below", "In those days the multitude being very great: the next chapter, painted overleaf.", "58%", "50%"],
+],
+
 };
