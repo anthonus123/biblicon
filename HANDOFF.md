@@ -20,9 +20,11 @@ and this file did not.
 - **Scope.** Started as desktop web only; **responsive down to phone width since 2026-09-27g**
   (see `## Status` below) — a native app "only if we see that it's worth it."
   Keep the existing page structure and extend it rather than redesign it.
-- **Images (2026-12-03):** from Wikimedia Commons, plus 13 whole pages of Paris gr. 74 from the BnF's
-  Gallica (credited "Source gallica.bnf.fr / BnF"; see that Session block). Sizes after it: Matthew
-  17.76 MB, Mark 13.91, Luke 18.06, John 13.96.
+- **Images (2026-12-04):** from Wikimedia Commons, plus 17 whole pages of Paris gr. 74 from the BnF's
+  Gallica (13 on 2026-12-03, 4 on 2026-12-04; credited "Source gallica.bnf.fr / BnF"; see those Session
+  blocks). Gallica's reuse terms are **non-commercial with the credit line**: any monetisation of
+  Biblicon needs a BnF licence for these 17. Sizes now: Matthew 17.96 MB, Mark 14.01, Luke 18.06,
+  John 14.05.
 - **Deliverables (paths changed 2026-09-27j, see that Session block):** `matthew/index.html`
   (~17.2 MB), `john/index.html` (~13.6 MB), `mark/index.html` (~13.4 MB as of 2026-11-01e, up from ~12.6 MB after the
   2026-09-26 icon search) and `luke/index.html` (~17.9 MB as of 2026-11-01f, ~16.1 MB as of 2026-11-01e, up from ~11 MB after the 2026-09-25c
@@ -449,6 +451,8 @@ and this file did not.
   if anything is ever needed back out of it.
 
 ## Next
+
+**2026-12-04: the owner said "take all the decisions that you think are the best and commit and push". All five open questions below were decided (see the 2026-12-04 Session block for each, so any one can be vetoed), the four medium matches are wired, and everything is committed and pushed. Gaps now: Matthew 11, Mark 5, Luke 5, John 1 (22).** What remains needs the owner: Google Search Console verification, and fetching the Ivan Alexander Tetraevangelion (BL Add MS 39627) folios from outside Commons if the gaps are to shrink further.
 
 **2026-12-03: the Gallica route is done — all 13 strong Paris gr. 74 folios are wired, as whole colour pages from the owner's own Gallica PDF (see that Session block). Gaps now: Matthew 13, Mark 6, Luke 5, John 2 (26, down from 39).** Still for the owner, from the same PDF (no new download needed; pages already extracted the same way): the four *medium* matches the 2026-11-02d B&W review set aside, now judgeable in colour — Matthew 17:24-27 fol. 35r (collectors and Peter at the gate, no fish), Matthew 22:15-22 fol. 44 (Pharisees and armed Herodians before the seated Christ), Mark 7:31-37 fol. 79v (the deaf-mute, Mark's own healing), John 3:1-21 fol. 171 (pl. 148b) (the bronze serpent beside a cross, John 3:14, Nicodemus not painted). Plus the card-thumbnail `focus` question and the `Greg.` whitelist question in that Session block.
 
@@ -7651,5 +7655,51 @@ converging as of 2026-09-27g/h).
      needs a word character. So St Gregory the Dialogist is silently absent from the automatic
      "Wisdom of the Fathers" picks in Matthew, Mark and John (Luke spells him "Gregory" and works).
      Fixing it would change many passages' quotations in three readers — owner's call.
-- **Next.** The owner list above. Nothing committed (owner did not ask).
+- **Next.** The owner list above. Nothing committed (owner did not ask). **(All five decided and committed 2026-12-04; see that block.)**
+
+## Session 2026-12-04 (owner delegated the open decisions; Gregory fix; four more Gallica icons; pushed)
+
+- **Did.** Owner asked whether the site was updated (it was not: 2026-12-03's work was uncommitted), then
+  "take all the decisions that you think are the best and commit and push". Four commits:
+  `537be75` (2026-12-03's verified work, as it was), `d9d0dca` (Gregory), `9701aef` (four icons), and
+  this HANDOFF update.
+- **Decisions taken on the owner's behalf (each reversible on its own):**
+  1. **`Greg.` fixed** (`fathers.js`). `/^greg(ory|\.)\b/` never matched "Greg." or "Greg., Hom. in Ev."
+     (`\b` after a period needs a word character). Now `/^greg(ory)?\b/`. Checked first that no
+     Nazianzen/Nyssa form would be misclaimed: the only ones are "Gregory Nyss." (Matthew) and
+     "Greg. Nyss." (Mark), which the old Dialogist line *was* swallowing; the Nyssa line now takes
+     them (`^greg(ory|\.)?\s*nyss`). Luke uses "Nyssen"/"Naz." and is byte-identical. Picks changed in
+     20 Matthew, 10 Mark, 11 John passages; Dialogist picks 0→19, 3→13, 0→11; Matthew gains one
+     Nyssa quotation (on fate, 2:1-12, genuinely his). `quotes.js` wrong Father 0 in all four.
+  2. **Card `focus` kept.** Cards were always cover-crops; focus only moves the window onto the
+     painting. The file is never cut.
+  3. **660px kept** for Gallica pages, matching every other image (1024px would add ~0.5 MB/reader
+     for a slightly sharper lightbox only).
+  4. **Licence: no code change**; recorded in `## Status` (non-commercial + credit line).
+  5. **All four medium matches wired** (tier a, one icon each), after viewing them in colour:
+     - Matthew `tax17` fol. 35r: title περὶ τῶν αἰτούντων τὰ δίδραχμα; after 17:27, before 18:1.
+       Collectors before grey-haired Peter; Christ (blue/gold) with apostles; Christ meets Peter
+       at a gateway and red-roofed house (17:25). Omont pl. 30: "Jésus lui ordonne de payer le
+       tribut". **No fish painted**, said plainly.
+     - Matthew `caesar22` fol. **44r**: title περὶ τοῦ κήνσου; after 22:22, before 22:23 (and the
+       red title περὶ τῶν Σαδδουκαίων lower down). The foremost Pharisee holds up a gold coin to the
+       seated Christ; two armed young men are the Herodians (Chrysostom quoted: "Herod's soldiers").
+     - Mark `deafmute` fol. 79v: ἐφφαθά and πτύσας in the text above; after 7:37, before 8:1.
+       **Fol. 80r has its own feeding-of-the-four-thousand painting with loaves**, so this strip is
+       the deaf man (Omont pl. 72 agrees). Which of the two youths is the deaf man is left open.
+       Closes the old `deafmute` Gotcha (the Dionysiou dumb-demoniac fresco stays rejected).
+       Added Mark's full-KJV story (Mark 48/48 icon passages).
+     - John `nicodemus` fol. **171v** (PDF page 372; 171r/page 371 is text only — the 2026-12-03
+       note's "fol. 171" meant this verso). After 3:15. Serpent on a golden pole, a haloed figure
+       with a rod, two haloed men (old in red, young in gold), a golden cross. **No figure is named**
+       (unlettered); Omont pl. 148 calls it the brazen serpent beside the Son of man lifted up.
+  Raw pages copied to `src/tools/raw/gallica_gr74/fol{35r,44r,79v,171v}.jpg` (gitignored).
+  Focus: 59, 60, 47, 70. Two title markers were dropped because `assemble.js` clamps markers to
+  9-92% and the top-margin titles sit at 4-5%; the readings still quote them.
+- **Verified.** `make` all four ok (Matthew 121 icons, Mark 90, Luke 115, John 82; front page and
+  `llms.txt` updated; `iconGap` texts extended). `quotes.js`: wrong Father 0 / no source 0 in all four,
+  John's 3 drifts pre-existing; the two new KJV flags (fol. 35r) are prose lead-ins to verbatim KJV.
+  `story_check` (Mark) clean. `overlay.py` on all four: markers on their figures/lines (two nudged).
+  Playwright on a local server: the four cards decode at 660px with focus applied, 0 console errors.
+- **Next.** See `## Next` (top entry).
 
