@@ -78,4 +78,9 @@ module.exports={
 "File:Evresete Dionysiou.jpg":"The Appearance at the Sea of Tiberias — Dionysiou, Athos, 1547",
 "File:Cathedral (Monreale) - Left wing transept - Miraculous catch of fish.jpg":"The Appearance at the Sea of Tiberias — Monreale, 12th c.",
 "File:Miracle of Christ at the Sea of Tiberias, GRACANICA 1 080A9396.jpg":"The Appearance at the Sea of Tiberias — Gračanica, 14th c.",
+
+// ---- Paris gr. 74, whole folios from Gallica (2026-12-03; see HANDOFF) ----
+"GALLICA:Grec 74 fol 175r":"The Nobleman's Son — Paris Gospels gr. 74, 11th c.",
+"GALLICA:Grec 74 fol 191r":"Martha and Mary Go Out to Christ — Paris Gospels gr. 74, 11th c.",
+"GALLICA:Grec 74 fol 210r":"Christ Among the Ten, the Doors Being Shut — Paris Gospels gr. 74, 11th c.",
 };

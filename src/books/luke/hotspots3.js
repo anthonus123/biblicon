@@ -1095,4 +1095,33 @@ module.exports={
  ["The trees", "Two small leafy trees stand either side of Christ and two tall trunks rise behind them. Luke places the scene only by name: he led them out as far as to Bethany.", "65%", "28%"],
  ["His feet", "Sandalled, planted on the green ground; in this picture he has not yet left it.", "92%", "50%"],
 ],
+
+// ---- Paris gr. 74, whole folios from Gallica (2026-12-03; see HANDOFF) ----
+"GALLICA:Grec 74 fol 114r":[
+ ["Verse 35 above", "μηδὲν βλάψαν αὐτόν: and hurt him not.", "51%", "28%"],
+ ["The building", "A red roof and slender columns; the synagogue, presumably.", "59%", "19%"],
+ ["The crowd", "Bearded men, a small child among them.", "58%", "27%"],
+ ["The possessed man", "Naked, wild-haired.", "58%", "40%"],
+ ["The demon", "A small dark winged shape at his mouth.", "54%", "44%"],
+ ["Thrown in the midst", "The same body stretched on the ground.", "63%", "43%"],
+ ["Christ", "Haloed, his hand raised, two apostles behind him.", "58%", "55%"],
+],
+
+"GALLICA:Grec 74 fol 141r":[
+ ["Verse 23 above", "ἵνα γεμισθῇ ὁ οἶκός μου: that my house may be filled.", "66%", "40%"],
+ ["The supper", "A table on a gilt arcaded base, cups and a bowl on a red cloth.", "77%", "28%"],
+ ["The host", "White-haired, behind the table.", "73%", "32%"],
+ ["At the door", "Men crowding in; who they are, the strip does not say.", "74%", "41%"],
+ ["The first house", "A man seated at home, the messenger before him.", "75%", "51%"],
+ ["The second house", "Another seated man, another visit.", "75%", "65%"],
+ ["The third house", "The messenger here in red.", "75%", "77%"],
+],
+
+"GALLICA:Grec 74 fol 149r":[
+ ["Verse 43 above", "ἔδωκεν αἶνον τῷ θεῷ: gave praise unto God.", "61%", "45%"],
+ ["Christ", "His halo marked with the cross.", "70%", "36%"],
+ ["The blind man", "One man, bent over a staff gripped in both hands.", "71%", "47%"],
+ ["Apostles", "Haloed, behind Christ.", "70%", "26%"],
+ ["The crowd", "Under a fruiting tree, the foremost with a hand lifted.", "70%", "58%"],
+],
 };

@@ -806,4 +806,25 @@ module.exports={
  ["The line","His dark-bearded companion holds a fishing line that runs down into the water. They immediately left the ship and their father, and followed him.","55%","80%"],
  ["Another scene","The edge of a different episode on the same wall: a haloed figure behind a patterned table, with others crowding behind. The calling does not continue into it.","40%","12%"],
 ],
+
+// ---- Paris gr. 74, whole folios from Gallica (2026-12-03; see HANDOFF) ----
+"GALLICA:Grec 74 fol 34v":[
+ ["Verse 18 above", "ἀπὸ τῆς ὥρας ἐκείνης: from that very hour, the line just over the picture.", "33%", "40%"],
+ ["Four apostles", "Haloed, at the left.", "44%", "33%"],
+ ["Christ", "His hand stretched toward the boy.", "44%", "46%"],
+ ["The demon", "A small black winged shape flying off: he departed out of him.", "44%", "51%"],
+ ["The boy", "Naked but for a loincloth, his hair on end.", "41%", "56%"],
+ ["On the ground", "A second figure like him, flat on his face.", "48%", "58%"],
+ ["The man in yellow", "Grey-bearded, his hand raised before the crowd; perhaps the father, though he does not kneel.", "44%", "65%"],
+],
+
+"GALLICA:Grec 74 fol 37r":[
+ ["Chapter 19 above", "ἐθεράπευσεν αὐτοὺς ἐκεῖ: he healed them there, just over the picture.", "58%", "60%"],
+ ["The king", "Crowned, before his palace.", "66%", "68%"],
+ ["The first servant", "Bowed to the ground at the king's feet: Lord, have patience with me.", "76%", "62%"],
+ ["The fellowservant", "Kneeling, his hands held out: fell down at his feet.", "76%", "49%"],
+ ["The prison", "A man in red inside a gold-framed arch, a man in blue laying hold of him.", "70%", "42%"],
+ ["Christ", "With two apostles, turned toward a crowd.", "67%", "22%"],
+ ["The crowd", "Unhaloed; perhaps the multitudes of 19:2.", "67%", "32%"],
+],
 };

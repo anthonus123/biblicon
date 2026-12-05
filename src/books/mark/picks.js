@@ -195,4 +195,21 @@ module.exports={
     "File:016 Ascension of Jesus Icon from Saint Paraskevi Church in Langadas.jpg",
     "File:Cathedral (Monreale) - Left wing transept - Ascension.jpg",
   ],
+
+// ---- Paris gr. 74, whole folios from Gallica (2026-12-03; see HANDOFF) ----
+  "capernaum": [
+    "GALLICA:Grec 74 fol 66r",
+  ],
+  "bethsaida": [
+    "GALLICA:Grec 74 fol 81r",
+  ],
+  "dumbspirit": [
+    "GALLICA:Grec 74 fol 83r",
+  ],
+  "bartimaeus": [
+    "GALLICA:Grec 74 fol 87r",
+  ],
+  "vineyard": [
+    "GALLICA:Grec 74 fol 89v",
+  ],
 };

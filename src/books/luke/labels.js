@@ -127,4 +127,9 @@ module.exports={
 "File:016 Ascension of Jesus Icon from Saint Paraskevi Church in Langadas.jpg":"The Ascension — Langadas, Greece, before 1900",
 "File:Cathedral (Monreale) - Left wing transept - Ascension.jpg":"The Ascension — Monreale, 12th c.",
 "File:Apostles capp.JPG":"Christ Blesses the Apostles — Cappadocia, Byzantine",
+
+// ---- Paris gr. 74, whole folios from Gallica (2026-12-03; see HANDOFF) ----
+"GALLICA:Grec 74 fol 114r":"The Demoniac in the Synagogue at Capernaum — Paris Gospels gr. 74, 11th c.",
+"GALLICA:Grec 74 fol 141r":"The Great Supper — Paris Gospels gr. 74, 11th c.",
+"GALLICA:Grec 74 fol 149r":"The Blind Man at Jericho — Paris Gospels gr. 74, 11th c.",
 };

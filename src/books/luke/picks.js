@@ -521,4 +521,15 @@ module.exports={
     // moment before the two Ascension icons above, and only Luke tells it.
     "File:Apostles capp.JPG",
   ],
+
+// ---- Paris gr. 74, whole folios from Gallica (2026-12-03; see HANDOFF) ----
+  "capernaum": [
+    "GALLICA:Grec 74 fol 114r",
+  ],
+  "greatsupper": [
+    "GALLICA:Grec 74 fol 141r",
+  ],
+  "blindjericho": [
+    "GALLICA:Grec 74 fol 149r",
+  ],
 };

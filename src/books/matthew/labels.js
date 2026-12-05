@@ -125,4 +125,8 @@ module.exports={
 "File:09 Epitaphios Icon in Assumption of Mary Church in Agios Vasileios.jpg":"The Epitaphios Threnos — Agios Vasileios, Greece, before 1900",
 "File:Sealing of Christ's Tomb (Russia, 19th c.).jpg":"The Sealing of the Tomb — Russia, late 19th c.",
 "File:Sleeping soldiers by Christ's tomb, Mileševa.jpg":"The Sleeping Guard — Mileševa, Serbia, 13th c.",
+
+// ---- Paris gr. 74, whole folios from Gallica (2026-12-03; see HANDOFF) ----
+"GALLICA:Grec 74 fol 34v":"The Healing of the Lunatick Boy — Paris Gospels gr. 74, 11th c.",
+"GALLICA:Grec 74 fol 37r":"The Unforgiving Servant — Paris Gospels gr. 74, 11th c.",
 };

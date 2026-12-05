@@ -52,7 +52,7 @@ function syncStream(p){
   if(!row) return;
   var k=selKey(p), im=rec(k);
   var img=row.querySelector('.frame img');
-  if(img&&k) img.setAttribute('src',src(k));
+  if(img&&k){ img.setAttribute('src',src(k)); focus(img,k); }
   var i=selIdx(p);
   row.querySelectorAll('.stripthumbs button').forEach(function(b,j){
     b.setAttribute('aria-current',j===i?'true':'false');});
@@ -157,12 +157,32 @@ function renderRail(){
 }
 
 /* ---------------- main ---------------- */
+// A whole manuscript page (the Gallica folios of Paris gr. 74) is mostly text, and the card's
+// cover-crop would centre on the text. `focus` is the painting's height on the page in percent;
+// it moves the card's window onto it. The image itself is never cut: drawer and lightbox show it whole.
+// object-position's percentage does not centre a point, and the card's shape changes with the
+// layout, so the window is worked out from the rendered size once the image has loaded.
+function focus(img,k){
+  var f=(rec(k)||{}).focus;
+  if(!f){ img.removeAttribute('data-focus'); img.style.objectPosition=''; return; }
+  img.setAttribute('data-focus',f); img.style.objectPosition='center '+f+'%';
+  if(img.complete&&img.naturalWidth) placeFocus(img); else img.addEventListener('load',function(){placeFocus(img);},{once:true});
+}
+function placeFocus(img){
+  var f=+img.getAttribute('data-focus'), w=img.clientWidth, h=img.clientHeight, nw=img.naturalWidth, nh=img.naturalHeight;
+  if(!f||!w||!h||!nw) return;
+  var H=w*nh/nw; if(H<=h) return;
+  var y=Math.max(0,Math.min(100,(f/100*H-h/2)/(H-h)*100));
+  img.style.objectPosition='center '+y.toFixed(1)+'%';
+}
+window.addEventListener('resize',function(){ document.querySelectorAll('img[data-focus]').forEach(placeFocus); });
 var mainEl=document.getElementById('stream');
 function card(p,big){
   var ks=imgsOf(p);
   var i=selIdx(p);
   var im=rec(ks[i]);
   var img=el('img',{src:src(ks[i]),alt:p.name,loading:'lazy'});
+  focus(img,ks[i]);
   var frame=el('div',{class:'frame'},[el('div',{class:'in'},[img])]);
   if(big){
     var plate=el('div',{class:'plate',id:'p-'+p.id,'data-pid':p.id});
@@ -184,6 +204,7 @@ function card(p,big){
       state.hot=1;              // the new icon has its own markers; keep the highlight in range
       var k=imgsOf(p)[n];
       img.setAttribute('src',src(k));
+      focus(img,k);
       if(tb) tb.textContent='Icon shown: '+rec(k).label+' · '+TIERB;
       st.querySelectorAll('.stripthumbs button').forEach(function(b,j){
         b.setAttribute('aria-current',j===n?'true':'false');});
@@ -289,7 +310,7 @@ function renderDrawer(keep){
     var cr=el('div',{class:'credit'});
     cr.innerHTML='<b style="color:var(--ink2);font-weight:600">'+esc(im.label)+'</b><br>'+esc(im.title)+(im.date?' · '+esc(im.date):'')+
       (im.artist?' · '+esc(im.artist):'')+' · '+esc(im.license)+
-      (im.page?' · <a href="'+im.page+'" target="_blank" rel="noopener">Wikimedia Commons</a>':'');
+      (im.page?' · <a href="'+im.page+'" target="_blank" rel="noopener">'+(im.origin==='gallica'?'Source gallica.bnf.fr / BnF':'Wikimedia Commons')+'</a>':'');
     d.appendChild(cr);
     if(p.tier==='b') d.appendChild(el('div',{class:'srcnote',text:TIERB}));
   }

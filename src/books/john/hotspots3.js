@@ -714,4 +714,32 @@ module.exports={
  ["Bare feet", "His feet are bare on the dark ground. I lay down my life, that I might take it again. No man taketh it from me, but I lay it down of myself.", "95%", "45%"],
  ["The trees", "Two thin trees with tufted crowns stand on the left. The painter gives no fold and no door, though the chapter opens with both: I am the door: by me if any man enter in, he shall be saved.", "35%", "10%"],
 ],
+
+// ---- Paris gr. 74, whole folios from Gallica (2026-12-03; see HANDOFF) ----
+"GALLICA:Grec 74 fol 175r":[
+ ["Verse 54 above", "τοῦτο πάλιν δεύτερον σημεῖον: This is again the second miracle.", "33%", "40%"],
+ ["Christ", "Seated on a cushioned seat.", "46%", "36%"],
+ ["The nobleman", "In red, his hand raised: Sir, come down ere my child die.", "46%", "43%"],
+ ["Three apostles", "Haloed, standing behind.", "45%", "23%"],
+ ["The son", "Propped up on a bed under a red cover.", "48%", "65%"],
+ ["Beside the bed", "A figure in red; servant or father, the painting does not say.", "45%", "58%"],
+],
+
+"GALLICA:Grec 74 fol 191r":[
+ ["Verse 29 above", "ἐγείρεται ταχὺ: she arose quickly.", "37%", "40%"],
+ ["Mary at home", "Veiled, seated between two men: Mary sat still in the house.", "46%", "27%"],
+ ["The comforters", "Two men in red, one seated, one standing.", "46%", "19%"],
+ ["At the door", "A second veiled woman, her hand raised toward the house.", "47%", "38%"],
+ ["Before Christ", "A third, standing: Martha by Omont's reading, perhaps Mary.", "48%", "51%"],
+ ["Christ", "Haloed, his hand lifted to her, two apostles behind.", "47%", "59%"],
+ ["The building", "Closing the strip on the right.", "46%", "71%"],
+],
+
+"GALLICA:Grec 74 fol 210r":[
+ ["Verse 23 above", "κεκράτηνται: they are retained, the last word before the picture.", "37%", "72%"],
+ ["Christ", "Haloed, inside a tall gilt doorframe: stood in the midst.", "47%", "46%"],
+ ["Five apostles", "On the left.", "47%", "30%"],
+ ["Five more", "On the right: ten in all, Thomas absent.", "47%", "61%"],
+ ["Verse 24 below", "Θωμᾶς δέ: But Thomas was not with them.", "59%", "24%"],
+],
 };

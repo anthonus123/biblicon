@@ -36,7 +36,7 @@ const whereShown=k=>(D.passages.find(p=>(p.imgs||[]).includes(k))||{}).range||''
 const userNote=userKeys.length
   ? `<p style="margin-top:14px">The exception is ${userKeys.map(k=>esc(D.images[k].label)
       +(whereShown(k)?' at '+esc(whereShown(k)):'')).join(', ')}: supplied by the reader, `
-    +`not taken from Wikimedia Commons.</p>`
+    +`not taken from Wikimedia Commons or the BnF&rsquo;s Gallica.</p>`
   : '';
 // Two sentences of the footer describe things a reader may not have yet: galleries of several
 // icons of one scene, and type icons. They used to be printed unconditionally with Matthew's
@@ -55,7 +55,7 @@ const typeClause=hasTypeIcon&&book.typeExample
   so on the card.` : '';
 const attribs=Object.values(D.images).filter(i=>i.license!=='user-supplied')
   .sort((a,b)=>a.title.localeCompare(b.title))
-  .map(i=>`<li>${esc(i.title)}${i.date?' · '+esc(i.date):''}${i.artist?' · '+esc(i.artist):''} · ${esc(i.license)}${i.page?` · <a href="${i.page}" target="_blank" rel="noopener">Commons</a>`:''}</li>`).join('\n');
+  .map(i=>`<li>${esc(i.title)}${i.date?' · '+esc(i.date):''}${i.artist?' · '+esc(i.artist):''} · ${esc(i.license)}${i.page?` · <a href="${i.page}" target="_blank" rel="noopener">${i.origin==='gallica'?'Source gallica.bnf.fr / BnF':'Commons'}</a>`:''}</li>`).join('\n');
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 
 // Every reader links to the other three and to the landing page, so opening one Gospel

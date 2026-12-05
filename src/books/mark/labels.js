@@ -88,4 +88,11 @@ module.exports={
 "File:Christos Apostolois Dionysiou.jpg":"Christ with the Apostles — Dionysiou, Athos, 1547",
 "File:016 Ascension of Jesus Icon from Saint Paraskevi Church in Langadas.jpg":"The Ascension — Langadas, Greece, before 1900",
 "File:Cathedral (Monreale) - Left wing transept - Ascension.jpg":"The Ascension — Monreale, 12th c.",
+
+// ---- Paris gr. 74, whole folios from Gallica (2026-12-03; see HANDOFF) ----
+"GALLICA:Grec 74 fol 66r":"The Unclean Spirit Cast Out at Capernaum — Paris Gospels gr. 74, 11th c.",
+"GALLICA:Grec 74 fol 81r":"The Blind Man of Bethsaida — Paris Gospels gr. 74, 11th c.",
+"GALLICA:Grec 74 fol 83r":"The Boy with the Dumb Spirit — Paris Gospels gr. 74, 11th c.",
+"GALLICA:Grec 74 fol 87r":"Blind Bartimaeus — Paris Gospels gr. 74, 11th c.",
+"GALLICA:Grec 74 fol 89v":"The Wicked Husbandmen — Paris Gospels gr. 74, 11th c.",
 };

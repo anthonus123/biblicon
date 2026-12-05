@@ -231,4 +231,12 @@ module.exports={
   ],
   "resurrection": "File:Ide Topos pou Ekato Dionysiou.jpg",
   "commission": "File:Christos Apostolois Dionysiou.jpg",
+
+// ---- Paris gr. 74, whole folios from Gallica (2026-12-03; see HANDOFF) ----
+  "boy17": [
+    "GALLICA:Grec 74 fol 34v",
+  ],
+  "servant": [
+    "GALLICA:Grec 74 fol 37r",
+  ],
 };

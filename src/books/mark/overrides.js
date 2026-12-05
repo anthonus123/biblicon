@@ -41,7 +41,8 @@ module.exports={
   story:"Immediately the Spirit driveth him into the wilderness, and he was there in the wilderness forty days, tempted of Satan, and was with the wild beasts; and the angels ministered unto him."},
  fishers:{type:'Event',keyVerse:17},
  authority:{type:'Teaching',keyVerse:22},
- capernaum:{type:'Miracle',keyVerse:27},
+ capernaum:{type:'Miracle',keyVerse:27,
+  story:"And there was in their synagogue a man with an unclean spirit; and he cried out, Saying, Let us alone; what have we to do with thee, thou Jesus of Nazareth? art thou come to destroy us? I know thee who thou art, the Holy One of God. And Jesus rebuked him, saying, Hold thy peace, and come out of him. And when the unclean spirit had torn him, and cried with a loud voice, he came out of him. And they were all amazed, insomuch that they questioned among themselves, saying, What thing is this? what new doctrine is this? for with authority commandeth he even the unclean spirits, and they do obey him. And immediately his fame spread abroad throughout all the region round about Galilee."},
  petersmother:{type:'Miracle',keyVerse:31,
   story:"Forthwith, when they were come out of the synagogue, they entered into the house of Simon and Andrew, with James and John. Simon’s wife’s mother lay sick of a fever, and anon they tell him of her; and he came and took her by the hand, and lifted her up, and immediately the fever left her, and she ministered unto them."},
  // The Chora lunette is the Church's general picture of his many healings, not this evening's own
@@ -106,7 +107,8 @@ module.exports={
  fourthousand:{type:'Miracle',keyVerse:8,
   story:"In those days the multitude being very great, and having nothing to eat, Jesus called his disciples unto him, and saith unto them, I have compassion on the multitude, because they have now been with me three days, and have nothing to eat: and if I send them away fasting to their own houses, they will faint by the way: for divers of them came from far. His disciples answered him, From whence can a man satisfy these men with bread here in the wilderness? He asked them, How many loaves have ye? And they said, Seven. He commanded the people to sit down on the ground, and he took the seven loaves, and gave thanks, and brake, and gave to his disciples to set before them, and they did set them before the people. They had a few small fishes, and he blessed, and commanded to set them also before them. So they did eat, and were filled, and they took up of the broken meat that was left seven baskets. They that had eaten were about four thousand, and he sent them away."},
  leaven:{type:'Teaching',keyVerse:15},
- bethsaida:{type:'Miracle',keyVerse:25},
+ bethsaida:{type:'Miracle',keyVerse:25,
+  story:"And he cometh to Bethsaida; and they bring a blind man unto him, and besought him to touch him. And he took the blind man by the hand, and led him out of the town; and when he had spit on his eyes, and put his hands upon him, he asked him if he saw ought. And he looked up, and said, I see men as trees, walking. After that he put his hands again upon his eyes, and made him look up: and he was restored, and saw every man clearly. And he sent him away to his house, saying, Neither go into the town, nor tell it to any in the town."},
  confession:{type:'Event',keyVerse:29},
  takecross:{type:'Teaching',keyVerse:34},
 
@@ -114,7 +116,8 @@ module.exports={
  transfiguration:{type:'Feast',keyVerse:7,
   story:"He said unto them, Verily I say unto you, That there be some of them that stand here, which shall not taste of death, till they have seen the kingdom of God come with power. After six days Jesus taketh with him Peter, and James, and John, and leadeth them up into an high mountain apart by themselves, and he was transfigured before them. His raiment became shining, exceeding white as snow, so as no fuller on earth can white them. There appeared unto them Elias with Moses, and they were talking with Jesus. Peter answered and said to Jesus, Master, it is good for us to be here: and let us make three tabernacles; one for thee, and one for Moses, and one for Elias. For he wist not what to say, for they were sore afraid. There was a cloud that overshadowed them, and a voice came out of the cloud, saying, This is my beloved Son: hear him. Suddenly, when they had looked round about, they saw no man any more, save Jesus only with themselves."},
  elias:{type:'Teaching',keyVerse:13},
- dumbspirit:{type:'Miracle',keyVerse:24},
+ dumbspirit:{type:'Miracle',keyVerse:24,
+  story:"And when he came to his disciples, he saw a great multitude about them, and the scribes questioning with them. And straightway all the people, when they beheld him, were greatly amazed, and running to him saluted him. And he asked the scribes, What question ye with them? And one of the multitude answered and said, Master, I have brought unto thee my son, which hath a dumb spirit; And wheresoever he taketh him, he teareth him: and he foameth, and gnasheth with his teeth, and pineth away: and I spake to thy disciples that they should cast him out; and they could not. He answereth him, and saith, O faithless generation, how long shall I be with you? how long shall I suffer you? bring him unto me. And they brought him unto him: and when he saw him, straightway the spirit tare him; and he fell on the ground, and wallowed foaming. And he asked his father, How long is it ago since this came unto him? And he said, Of a child. And ofttimes it hath cast him into the fire, and into the waters, to destroy him: but if thou canst do any thing, have compassion on us, and help us. Jesus said unto him, If thou canst believe, all things are possible to him that believeth. And straightway the father of the child cried out, and said with tears, Lord, I believe; help thou mine unbelief. When Jesus saw that the people came running together, he rebuked the foul spirit, saying unto him, Thou dumb and deaf spirit, I charge thee, come out of him, and enter no more into him. And the spirit cried, and rent him sore, and came out of him: and he was as one dead; insomuch that many said, He is dead. But Jesus took him by the hand, and lifted him up; and he arose. And when he was come into the house, his disciples asked him privately, Why could not we cast him out? And he said unto them, This kind can come forth by nothing, but by prayer and fasting."},
  greatest:{type:'Teaching',keyVerse:35},
  notagainst:{type:'Teaching',keyVerse:40},
  offend:{type:'Teaching',keyVerse:50},
@@ -127,7 +130,8 @@ module.exports={
  foretold:{type:'Teaching',keyVerse:33},
  zebedee:{type:'Teaching',keyVerse:38},
  minister:{type:'Teaching',keyVerse:45},
- bartimaeus:{type:'Miracle',keyVerse:52},
+ bartimaeus:{type:'Miracle',keyVerse:52,
+  story:"And they came to Jericho: and as he went out of Jericho with his disciples and a great number of people, blind Bartimaeus, the son of Timaeus, sat by the highway side begging. And when he heard that it was Jesus of Nazareth, he began to cry out, and say, Jesus, thou son of David, have mercy on me. And many charged him that he should hold his peace: but he cried the more a great deal, Thou son of David, have mercy on me. And Jesus stood still, and commanded him to be called. And they call the blind man, saying unto him, Be of good comfort, rise; he calleth thee. And he, casting away his garment, rose, and came to Jesus. And Jesus answered and said unto him, What wilt thou that I should do unto thee? The blind man said unto him, Lord, that I might receive my sight. And Jesus said unto him, Go thy way; thy faith hath made thee whole. And immediately he received his sight, and followed Jesus in the way."},
 
  // ---- chapter 11 ----
  entry:{type:'Feast',keyVerse:9,
@@ -140,7 +144,8 @@ module.exports={
  bywhat:{type:'Teaching',keyVerse:33},
 
  // ---- chapter 12 ----
- vineyard:{type:'Parable',keyVerse:10},
+ vineyard:{type:'Parable',keyVerse:10,
+  story:"And he began to speak unto them by parables. A certain man planted a vineyard, and set an hedge about it, and digged a place for the winefat, and built a tower, and let it out to husbandmen, and went into a far country. And at the season he sent to the husbandmen a servant, that he might receive from the husbandmen of the fruit of the vineyard. And they caught him, and beat him, and sent him away empty. And again he sent unto them another servant; and at him they cast stones, and wounded him in the head, and sent him away shamefully handled. And again he sent another; and him they killed, and many others; beating some, and killing some. Having yet therefore one son, his wellbeloved, he sent him also last unto them, saying, They will reverence my son. But those husbandmen said among themselves, This is the heir; come, let us kill him, and the inheritance shall be our’s. And they took him, and killed him, and cast him out of the vineyard. What shall therefore the lord of the vineyard do? he will come and destroy the husbandmen, and will give the vineyard unto others. And have ye not read this scripture; The stone which the builders rejected is become the head of the corner: This was the Lord’s doing, and it is marvellous in our eyes? And they sought to lay hold on him, but feared the people: for they knew that he had spoken the parable against them: and they left him, and went their way."},
  tribute:{type:'Teaching',keyVerse:17},
  risen:{type:'Teaching',keyVerse:27},
  commandment:{type:'Teaching',keyVerse:30},

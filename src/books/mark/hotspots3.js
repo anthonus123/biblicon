@@ -837,4 +837,53 @@ module.exports={
  ["What is left out", "There is no third man in either boat. Mark says the sons of Zebedee left their father Zebedee in the ship with the hired servants; the painter shows the four alone.", "65%", "88%"],
  ["The edge of another panel", "At the far left, cropped by the camera, a haloed figure sits behind a patterned table: part of a separate scene further along the same wall.", "40%", "12%"],
 ],
+
+// ---- Paris gr. 74, whole folios from Gallica (2026-12-03; see HANDOFF) ----
+"GALLICA:Grec 74 fol 66r":[
+ ["Verse 29 below", "ἐκ τῆς συναγωγῆς ἐξελθόντες: when they were come out of the synagogue, the next line.", "22%", "35%"],
+ ["The possessed man", "Naked, bent back, head thrown up: the unclean spirit had torn him.", "14%", "38%"],
+ ["Christ", "Haloed, his hand raised.", "16%", "54%"],
+ ["Two apostles", "Behind Christ, by a slim tree.", "16%", "64%"],
+ ["The kneeling youth", "In red, his hands at small things on the ground; Mark gives him no part.", "20%", "45%"],
+ ["The old man", "With a staff, bowing, both hands raised.", "17%", "31%"],
+ ["The crowd", "Bearded men: they were all amazed.", "15%", "24%"],
+ ["Not this passage", "The lower painting is Simon's wife's mother, 1:29-31.", "45%", "50%"],
+],
+
+"GALLICA:Grec 74 fol 81r":[
+ ["Verse 27 above", "Καισαρείας τῆς Φιλίππου: the towns of Caesarea Philippi, the last words before the picture.", "25%", "50%"],
+ ["Christ", "Haloed, his hand reaching toward the man's face.", "35%", "39%"],
+ ["The blind man", "A young man in a short red tunic.", "35%", "49%"],
+ ["The staff", "Long and thin, a blind man's staff.", "41%", "44%"],
+ ["Three apostles", "Haloed, behind Christ.", "35%", "27%"],
+ ["The onlookers", "Bearded men in long mantles.", "35%", "59%"],
+],
+
+"GALLICA:Grec 74 fol 83r":[
+ ["Verse 27 above", "ἤγειρεν αὐτόν, καὶ ἀνέστη: he lifted him up; and he arose.", "42%", "62%"],
+ ["Christ", "Haloed, pointing.", "51%", "41%"],
+ ["The demon", "A small black winged shape between them.", "54%", "48%"],
+ ["Two naked figures", "Wild-haired, one leaning forward, one upright behind.", "50%", "54%"],
+ ["As one dead", "A third such body flat on the ground.", "58%", "51%"],
+ ["Four apostles", "Haloed, at the left.", "51%", "28%"],
+ ["The crowd", "The foremost in red, his hand raised.", "52%", "65%"],
+],
+
+"GALLICA:Grec 74 fol 87r":[
+ ["Verse 52 above", "ἠκολούθει τῷ Ἰησοῦ ἐν τῇ ὁδῷ: followed Jesus in the way.", "55%", "35%"],
+ ["Christ", "Haloed, his hand reaching toward the man's face.", "62%", "38%"],
+ ["Bartimaeus", "One man, in red, bent forward on a staff.", "63%", "46%"],
+ ["Three apostles", "Haloed, at his back.", "63%", "24%"],
+ ["The crowd", "Long mantles, the foremost with a hand raised.", "63%", "57%"],
+],
+
+"GALLICA:Grec 74 fol 89v":[
+ ["Psalm above", "θαυμαστὴ ἐν ὀφθαλμοῖς ἡμῶν: marvellous in our eyes, verse 11.", "34%", "40%"],
+ ["The vineyard", "Vines heavy with blue grapes.", "47%", "78%"],
+ ["The beaters", "Clubs swung overhead.", "44%", "62%"],
+ ["The beaten", "A man in a long blue robe down on one knee, a man in red sinking beside him.", "51%", "55%"],
+ ["More clubs", "Another pair, clubs raised.", "45%", "45%"],
+ ["The group at the left", "One in a long gold robe among short tunics; nothing names them.", "47%", "30%"],
+ ["Verse 12 below", "And they sought to lay hold on him.", "58%", "40%"],
+],
 };

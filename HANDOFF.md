@@ -20,6 +20,9 @@ and this file did not.
 - **Scope.** Started as desktop web only; **responsive down to phone width since 2026-09-27g**
   (see `## Status` below) — a native app "only if we see that it's worth it."
   Keep the existing page structure and extend it rather than redesign it.
+- **Images (2026-12-03):** from Wikimedia Commons, plus 13 whole pages of Paris gr. 74 from the BnF's
+  Gallica (credited "Source gallica.bnf.fr / BnF"; see that Session block). Sizes after it: Matthew
+  17.76 MB, Mark 13.91, Luke 18.06, John 13.96.
 - **Deliverables (paths changed 2026-09-27j, see that Session block):** `matthew/index.html`
   (~17.2 MB), `john/index.html` (~13.6 MB), `mark/index.html` (~13.4 MB as of 2026-11-01e, up from ~12.6 MB after the
   2026-09-26 icon search) and `luke/index.html` (~17.9 MB as of 2026-11-01f, ~16.1 MB as of 2026-11-01e, up from ~11 MB after the 2026-09-25c
@@ -447,11 +450,13 @@ and this file did not.
 
 ## Next
 
+**2026-12-03: the Gallica route is done — all 13 strong Paris gr. 74 folios are wired, as whole colour pages from the owner's own Gallica PDF (see that Session block). Gaps now: Matthew 13, Mark 6, Luke 5, John 2 (26, down from 39).** Still for the owner, from the same PDF (no new download needed; pages already extracted the same way): the four *medium* matches the 2026-11-02d B&W review set aside, now judgeable in colour — Matthew 17:24-27 fol. 35r (collectors and Peter at the gate, no fish), Matthew 22:15-22 fol. 44 (Pharisees and armed Herodians before the seated Christ), Mark 7:31-37 fol. 79v (the deaf-mute, Mark's own healing), John 3:1-21 fol. 171 (pl. 148b) (the bronze serpent beside a cross, John 3:14, Nicodemus not painted). Plus the card-thumbnail `focus` question and the `Greg.` whitelist question in that Session block.
+
 **2026-11-02d: Paris gr. 74's whole cycle IS on Commons — Omont's 1908 B&W facsimile, two PDFs (see that Session block). ~17 gap strips identified and viewed; nothing wired, pending two owner rulings (crop+rotate a strip out of a PD plate; B&W as an icon).** Review sheets (`review_1-3.jpg`), Omont's plate notices (`*.txt.plates`), the rotated plates and cropped strips are saved in `src/tools/raw/omont/` (gitignored, local only); the Session block's table is the durable record. **Owner ruled 2026-11-02d: no crops at all (not even the whole rotated plate), and B&W only for strong matches — so the Omont strips are closed.** The one open route is colour whole folios from Gallica (ark:/12148/btv1b105494556, public domain; Gallica blocks scripts, so the owner downloads them). The thirteen strong-match folios are listed in the 2026-11-02d Session block under "Owner rulings".
 
 **2026-11-02c: a full search pass found nothing new — the Gallica bot uploads, four psalters and ~1,760 files from 22 never-pooled fresco programmes. See that Session block before searching any of them again.** Remaining leads all need the owner: Paris gr. 74 and the Ivan Alexander Tetraevangelion (BL Add MS 39627, ~366 miniatures, only ~40 on Commons) from outside Commons, or the self-cropping ruling.
 
-**2026-11-02: Paris gr. 74 (BnF, 11th c., `Category:Codex Parisinus Graecus 74`) filled ten gaps** — see that Session block. **Later 2026-11-02 (second Session block): Paris gr. 510 (the Paris Gregory, 879–883) filled three more — Luke `twelveyears` 2:42-52, and the rich young man/ruler in Matthew 19:16-30 and Luke 18:18-23 (one page, both readers). Gaps now Matthew 15, Mark 11, Luke 8, John 5.** Its ~300 miniatures not on Commons are the biggest remaining lead (Gallica blocks scripted access; needs the owner to fetch folios). Remaining gaps after it: Matthew 16, Mark 11, Luke 10, John 5 (by `make check`).
+**2026-11-02: Paris gr. 74 (BnF, 11th c., `Category:Codex Parisinus Graecus 74`) filled ten gaps** — see that Session block. **Later 2026-11-02 (second Session block): Paris gr. 510 (the Paris Gregory, 879–883) filled three more — Luke `twelveyears` 2:42-52, and the rich young man/ruler in Matthew 19:16-30 and Luke 18:18-23 (one page, both readers). Gaps now Matthew 15, Mark 11, Luke 8, John 5.** Its ~300 miniatures not on Commons are the biggest remaining lead (Gallica blocks scripted access; needs the owner to fetch folios). Remaining gaps after it: Matthew 16, Mark 11, Luke 10, John 5 (by `make check`). **RESOLVED 2026-12-03: 13 more filled from the Gallica PDF; now Matthew 13, Mark 6, Luke 5, John 2.**
 
 **Patristic sourcing: the credit lines are fixed (see `## Status`, 2026-09-27d); the underlying
 source is not, and may never be under current constraints.** If a future session ever finds a
@@ -490,7 +495,7 @@ Dionysiou `Christos Apostolois`, 38 markers), plus 2 more icons and 15 markers w
 **Mark's icon search, 2026-09-26: disposition of all 13 remaining "wanted" subjects.** Two more
 of the original 15 were found and wired that day (see the Session block); what is left, in
 verse order, with what was actually tried:
-1. **Seven settled by earlier Gotchas, not re-opened this session** — each already has a
+1. **Seven settled by earlier Gotchas, not re-opened this session** (**2026-12-03: `bartimaeus` RESOLVED — Paris gr. 74 fol. 87r paints Mark's one blind man under the title περὶ Βαρτιμαίου**) — each already has a
    documented reason no file exists for it in this reader: `water` (6:45-52, Peter walking on the
    water is Matthew's own detail, not Mark's), `deafmute` (7:31-37, the Dionysiou dumb-demoniac
    fresco is a different healing), `bartimaeus` (10:46-52, Mark names one blind man where the
@@ -507,7 +512,7 @@ verse order, with what was actually tried:
    it is a different healing entirely. The last four — `betrayer`, `highpriest`, `death`, `veil` —
    are one scene, one passage: the scene is already painted elsewhere in this reader, under a
    neighbouring passage's own name.
-2. **Five are dead ends Matthew's and Luke's own searches already reached.** This session checked
+2. **Five are dead ends Matthew's and Luke's own searches already reached.** (**2026-12-03: `demoniac` (Mark's `capernaum`), `boy` (`dumbspirit`) and `husbandmen` (`vineyard`) RESOLVED from Paris gr. 74 fols. 66r, 83r, 89v; Luke 4:31-37 too, fol. 114r.**) This session checked
    `make check`'s own "wanted" list for Matthew and Luke (solid) and re-grepped the shared
    `pool.json` two ways — a narrow Greek-transliteration pass restricted to the trusted
    Orthodox-cycle categories (compound patterns, e.g. `daimon.*sunagog`), and a looser English
@@ -526,7 +531,7 @@ verse order, with what was actually tried:
    the Serbian and Bulgarian monasteries, the Moldavian painted monasteries, Sinai, Athens,
    Rublev, Novgorod, Pskov, the Tretyakov, Nerezi, Cyprus, Kariye, Troodos — the full `CYCLES` list (**correction 2026-11-01f: 23 of the 37 `CYCLES` names pool zero files — Chora, Daphni, Nea Moni, Sinai, the Moldavian monasteries, Rublev, Novgorod, Pskov, the Tretyakov, the Russian Museum, Kariye and Troodos among them; Rila pooled 19. See the 2026-11-01f Session block for the real names. Earlier correction, 2026-11-01d: the Dečani, Sopoćani, Mileševa, Studenica, Nerezi and Protaton names in that list match no Commons category, so none of their files were ever pooled; Mystras, Lesnovo and Staro Nagoričane were never listed at all — see that Session block**)
    in `harvest_pool.js`).
-3. **One is this session's own fresh dead end** — nobody had searched for it before: `bethsaida`
+3. **One is this session's own fresh dead end** (**RESOLVED 2026-12-03: Paris gr. 74 fol. 81r**) — nobody had searched for it before: `bethsaida`
    (8:22-26, the blind man healed by degrees). A free-text Commons search turned up one candidate,
    a 6th-century Byzantine ivory (`File:Antwerpen Museum Mayer van den Bergh Byzantine ivory of
    Christ healing miraculously 6th century 2518.jpg`) — rejected: the uploader's own description
@@ -559,7 +564,7 @@ Luke, in order:
    chose not to use it, on the same reasoning the retraction itself gave: the catalogue entry
    doesn't confirm the panel depicts this scene. No further work needed here unless the owner
    reopens it.
-3. **8 passages still want an icon** (10 until 2026-11-02b wired `twelveyears` and `richruler` from Paris gr. 510; 16 until 2026-11-02 wired `figtree`, `prodigal`, `zacchaeus`, `sinfulwoman`, `marthamary` and `children` from Paris gr. 74 — **Zacchaeus below is RESOLVED**; 20 until 2026-11-01f wired `shepherds`, `synagogue`, `richfool` and `lazarus` — **and the harvest's `CYCLES` list is 23 of 37 names empty, not seven; see the 2026-11-01f Session block**; 24 until 2026-11-01e wired `nain`, `mites`, `bowedwoman` and `dropsy`; **match keywords against `pool.json` category names, not just file titles — see the 2026-11-01e Session block**) (26 until 2026-11-01d wired `herodtrial` 23:6-12 and `simoncyrene` 23:26-32 from Staro Nagoričane; **and the "categories already enumerated" below was wrong for seven Serbian/Macedonian/Greek programmes — see the 2026-11-01d Session block before trusting it**) (down from 39, net unchanged from the harvest's own first
+3. **8 passages still want an icon** (**5 since 2026-12-03: `capernaum`, `greatsupper`, `blindjericho` wired from Paris gr. 74**) (10 until 2026-11-02b wired `twelveyears` and `richruler` from Paris gr. 510; 16 until 2026-11-02 wired `figtree`, `prodigal`, `zacchaeus`, `sinfulwoman`, `marthamary` and `children` from Paris gr. 74 — **Zacchaeus below is RESOLVED**; 20 until 2026-11-01f wired `shepherds`, `synagogue`, `richfool` and `lazarus` — **and the harvest's `CYCLES` list is 23 of 37 names empty, not seven; see the 2026-11-01f Session block**; 24 until 2026-11-01e wired `nain`, `mites`, `bowedwoman` and `dropsy`; **match keywords against `pool.json` category names, not just file titles — see the 2026-11-01e Session block**) (26 until 2026-11-01d wired `herodtrial` 23:6-12 and `simoncyrene` 23:26-32 from Staro Nagoričane; **and the "categories already enumerated" below was wrong for seven Serbian/Macedonian/Greek programmes — see the 2026-11-01d Session block before trusting it**) (down from 39, net unchanged from the harvest's own first
    pass — `emmausroad` was found on a second look after `twelveyears` was retracted): Zacchaeus
    (searched again, nothing — likely permanent, same as `nain`), the woman bowed together at
    13:10-17 (**wired 2026-11-01e from `Cathedral (Monreale) - Counterfacade Miracle of J.C. mosaic 01.jpg`, the woman's half, which no title search could find**; Monreale's own Commons record turned out to hold only half the mosaic — the crowd's
@@ -2151,6 +2156,8 @@ keeping, delete the files *and* their `pick_keys.json` entries together.
   Gadarene fresco whose inscription is plural (Mark has a single Gerasene — the Ravenna mosaic
   serves instead), and the Dionysiou dumb-demoniac for the deaf-mute of 7:31-37, a different
   healing. Those five passages stay tier c and `make check` lists them as still wanting an icon.
+  **2026-12-03: Bartimaeus is no longer one of them** — Paris gr. 74 fol. 87r paints Mark's single
+  blind man under the book's own title περὶ Βαρτιμαίου; the rule held and found its picture.
   The same rule made two positive finds: the Monreale paralytic, whose own inscription reads
   APERVERVNT TECTVM and which shows two men opening the roof, is not Matthew's — he puts nobody
   on a roof — and the Ravenna denial of Peter fits 14:66-72 exactly.
@@ -7574,4 +7581,75 @@ converging as of 2026-09-27g/h).
     most likely Luke 24:36-43, possibly a gallery or tier-a upgrade for Luke's tier-b `peace`.
     One caveat: the apostles gaze upward, which is unusual for this scene. Not wired; it needs
     its own viewing session. For John 20:19-23 it would be a cross-Gospel match.
+
+## Session 2026-12-03 (Paris gr. 74 from Gallica: 13 gaps filled with whole colour pages)
+
+- **Did.** Owner downloaded Gallica's own PDF of BnF grec 74 (`~/Downloads/Grec_74__btv1b105494556.pdf`,
+  480 pages, ~1024px per page) and said "wire them all and dont stop". Extracted every page
+  (`pdfimages -j … -p p`); **PDF page N = fol. (N−29)/2 recto, (N−30)/2 verso** (page 81 is
+  fol. 26r), checked against the pencil foliation in the top-right corner of all 13 target rectos.
+  The 26 candidate pages (recto and verso of each folio) are in `src/tools/raw/gallica_gr74/`
+  (gitignored; regenerate from the PDF with the command above). Each scene was identified from
+  Omont's plate notice and then **confirmed by reading the Greek just above and below the
+  painting** (quoted in each reading and given a marker).
+- **Wired (all tier a, one icon each, primary):**
+  Matthew `boy17` fol. 34v (after 17:18) · `servant` fol. 37r (after 19:2 — the left group may be
+  19:2's multitudes; hedged) · Mark `capernaum` fol. 66r (upper strip, before 1:29; the lower strip
+  is Peter's mother-in-law, marked "Not this passage") · `bethsaida` fol. 81r (after 8:27a; red
+  kephalaion title "περὶ τοῦ τυφλοῦ") · `dumbspirit` fol. 83r (between 9:27 and 9:28; the boy painted
+  standing twice and lying once — Omont's plural "démoniaques" explained) · `bartimaeus` fol. 87r
+  (**one** blind man, under the red title "περὶ Βαρτιμαίου" — closes the old Gotcha that the pool's
+  only Jericho file showed Matthew's two) · `vineyard` fol. 89v (between 12:11 and 12:12; clubs, no
+  stones, no killing, no son marked) · Luke `capernaum` fol. 114r (after 4:35; the body thrown "in
+  the midst", Luke's own detail) · `greatsupper` fol. 141r (after 14:23; table, three houses) ·
+  `blindjericho` fol. 149r (after 18:43; the recto of the Zacchaeus leaf) · John `nobleman` fol. 175r
+  (after 4:54; Christ seated, the son on a bed in a separate house) · `resurrectionlife` fol. 191r
+  (between 11:29 and 11:30; which sister meets Christ left open) · `doorsshut` fol. 210r (between
+  20:23 and 20:24; Christ in a doorframe, **ten** haloed apostles, five each side — Thomas absent).
+  Fathers, all verbatim from each book's `catena.json` and whitelisted: Jerome, Chrysostom (Mt);
+  Bede, Theophylact ×3, Augustine (Mk); Bede, Gregory, Cyril (Lk); Bede, Chrysostom, Augustine (Jn).
+- **Plumbing (new).** `src/tools/encode_gallica.py` writes the 660px WebP and an `image_meta.json`
+  record keyed `GALLICA:Grec 74 fol <F>` with `source:"gallica"`, page = the ark URL (Gallica blocks
+  scripts, so per-view `fN.item` links could not be verified — the ark root is used). `assemble.js`
+  strips the `GALLICA:` prefix, anchors the extension strip to real extensions (checked: no existing
+  title changes) and passes `origin` and `focus`. `app.js` and the footer credit print **"Source
+  gallica.bnf.fr / BnF"** (Gallica's required mention) instead of "Wikimedia Commons"; the
+  reader-supplied-icon note now says "not taken from Wikimedia Commons or the BnF's Gallica".
+- **Card thumbnails (`focus`).** A whole page is mostly text, and the card's cover-crop centred
+  on the text (screenshot showed only Greek). Each Gallica record has a hand-set `focus` (the
+  painting's height on the page, %); `app.js` `focus()/placeFocus()` computes `object-position`
+  from the rendered size so the card window centres on the painting at any card width. **The image
+  file is never cut**: drawer and lightbox show the whole page. Put to the owner below.
+- **Stories.** Added full-KJV scripture stories for Mark's five (into their existing entries) and
+  Luke's three (new entries; Luke header "other 83 passages"). Matthew `servant` keeps the owner's
+  original story from `icons_orig.json` (an override briefly shadowed it and was removed: `ov.story`
+  wins over `o.story` in `assemble.js`, so **never add a Matthew override story for one of the 46
+  original passages**).
+  Story counts: Mark 47/47, Luke 69/69 icon passages.
+- **Verified.** `make` all four ok (Matthew 119 icons, Mark 89, Luke 115, John 81 — front page and
+  `llms.txt` updated; `iconGap` texts extended). `quotes.js`: 0 wrong Father / no source / drift in
+  all four except John's 3 pre-existing drifts; every flagged KJV clause in the new prose checked
+  verbatim by hand; all 13 Father quotations string-matched to the right attribution. `story_check`
+  clean for the nine new stories. `overlay.py` on all 13: every marker on its figure or Greek line
+  (three nudged). 6-gram overlap: source-intro sentences varied; residue is institution names.
+  Playwright (cache-busted, desktop and 390px): all images decode in all four readers, the 13 cards
+  show their paintings, credit lines read "Source gallica.bnf.fr / BnF", 0 console errors.
+- **Correction to 2026-11-02d:** its line "the ten gr. 74 icons already wired are whole pages" is
+  wrong — those ten are Commons uploaders' **strips** (see the 2026-11-02 block, ~2.2–2.6:1). These
+  13 are the first whole pages, and the first images not from Commons.
+- **For the owner.**
+  1. Card thumbnails: OK to frame the card on the painting (`focus`), or keep the plain centre crop
+     (which shows only text)? The file itself stays whole either way.
+  2. The paintings are small inside a whole page (drawer at phone width especially). That follows
+     from the no-crop ruling; encoding these 13 at their native 1024px instead of 660px would help
+     the lightbox a little, at ~+0.5 MB per reader.
+  3. Gallica's terms: free reuse is **non-commercial with the credit line**. Biblicon qualifies; any
+     future monetisation would need a BnF licence for these 13 images.
+  4. The four medium matches listed in `## Next` (fol. 35r, 44, 79v and 171).
+  5. **Pre-existing, not changed:** `fathers.js` `/^greg(ory|\.)\b/i` never matches the bare
+     abbreviation `Greg.` (as in "Greg., Mor." or John's "Greg."), because `\b` after a period
+     needs a word character. So St Gregory the Dialogist is silently absent from the automatic
+     "Wisdom of the Fathers" picks in Matthew, Mark and John (Luke spells him "Gregory" and works).
+     Fixing it would change many passages' quotations in three readers — owner's call.
+- **Next.** The owner list above. Nothing committed (owner did not ask).
 

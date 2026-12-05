@@ -22,6 +22,15 @@ in `hotspots2.js`, and run `make`. The check fails if an icon has no label.
 The paths in these scripts assume they are run from this directory. They were written for one
 harvest and are kept as a record of the method rather than as a polished tool.
 
+# Images that are not on Commons
+
+`encode_gallica.py` takes whole pages of Paris, BnF grec 74 from the PDF the owner downloaded from
+Gallica (Gallica refuses scripted access) and gives them their own `image_meta.json` records
+(`GALLICA:Grec 74 fol <F>`, `source: "gallica"`), so the credit line names Gallica as its terms
+require. Pages are used whole: no image in Biblicon may be a crop we made. Each record's `focus`
+only moves the card thumbnail's window onto the painting. Its header comment has the PDF-page to
+folio rule.
+
 # Checking the quotations
 
 `quotes.js` (`BOOK=john node src/tools/quotes.js`) checks the words inside the readings and

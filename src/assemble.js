@@ -38,8 +38,11 @@ const images={};
 for(const [title,k] of Object.entries(keys)){
   const p=pool[title]||{};
   const hx=hotdb[title]||{};
-  images[k]={ file:k+'.webp', label:labels[title]||title.replace(/^File:/,'').replace(/\.\w+$/,''),
-    title:title.replace(/^File:/,'').replace(/\.\w+$/,''),
+  // Gallica pages (src/tools/encode_gallica.py) carry no file extension in their key; the
+  // extension strip below must not eat a folio number, so it is anchored to real extensions.
+  const bare=title.replace(/^(File|GALLICA):/,'').replace(/\.(jpe?g|png|tiff?|gif|webp|svg)$/i,'');
+  images[k]={ file:k+'.webp', label:labels[title]||bare,
+    title:bare, origin:p.source||'commons', focus:p.focus||0,
     artist:(p.artist||'').replace(/\s+/g,' ').replace(/^(.+?)\1$/,'$1').replace(/^(unknown author|unknown|anonymous)$/i,'Unknown').slice(0,120), license:p.license||'', date:p.date||'',
     page:p.page||'', read:hx.read||'', hot:(hx.hot||[]).map(clampHot) };
 }

@@ -161,4 +161,15 @@ module.exports={
     "File:Cathedral (Monreale) - Left wing transept - Miraculous catch of fish.jpg",
     "File:Miracle of Christ at the Sea of Tiberias, GRACANICA 1 080A9396.jpg",
   ],
+
+// ---- Paris gr. 74, whole folios from Gallica (2026-12-03; see HANDOFF) ----
+  "nobleman": [
+    "GALLICA:Grec 74 fol 175r",
+  ],
+  "resurrectionlife": [
+    "GALLICA:Grec 74 fol 191r",
+  ],
+  "doorsshut": [
+    "GALLICA:Grec 74 fol 210r",
+  ],
 };
