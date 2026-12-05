@@ -499,7 +499,7 @@ Dionysiou `Christos Apostolois`, 38 markers), plus 2 more icons and 15 markers w
 **Mark's icon search, 2026-09-26: disposition of all 13 remaining "wanted" subjects.** Two more
 of the original 15 were found and wired that day (see the Session block); what is left, in
 verse order, with what was actually tried:
-1. **Seven settled by earlier Gotchas, not re-opened this session** (**2026-12-03: `bartimaeus` RESOLVED — Paris gr. 74 fol. 87r paints Mark's one blind man under the title περὶ Βαρτιμαίου**) — each already has a
+1. **Seven settled by earlier Gotchas, not re-opened this session** (**2026-12-03: `bartimaeus` RESOLVED — Paris gr. 74 fol. 87r paints Mark's one blind man under the title περὶ Βαρτιμαίου**; **2026-12-04: `deafmute` RESOLVED — Paris gr. 74 fol. 79v, after 7:37**) — each already has a
    documented reason no file exists for it in this reader: `water` (6:45-52, Peter walking on the
    water is Matthew's own detail, not Mark's), `deafmute` (7:31-37, the Dionysiou dumb-demoniac
    fresco is a different healing), `bartimaeus` (10:46-52, Mark names one blind man where the
