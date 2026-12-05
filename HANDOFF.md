@@ -452,7 +452,7 @@ and this file did not.
 
 ## Next
 
-**2026-12-04: the owner said "take all the decisions that you think are the best and commit and push". All five open questions below were decided (see the 2026-12-04 Session block for each, so any one can be vetoed), the four medium matches are wired, and everything is committed and pushed. Gaps now: Matthew 11, Mark 5, Luke 5, John 1 (22).** What remains needs the owner: Google Search Console verification, and fetching the Ivan Alexander Tetraevangelion (BL Add MS 39627) folios from outside Commons if the gaps are to shrink further.
+**2026-12-04: the owner said "take all the decisions that you think are the best and commit and push". All five open questions below were decided (see the 2026-12-04 Session block for each, so any one can be vetoed), the four medium matches are wired, and everything is committed and pushed. Gaps now: Matthew 11, Mark 5, Luke 5, John 1 (22).** What remains needs the owner: fetching the Ivan Alexander Tetraevangelion (BL Add MS 39627) folios from outside Commons if the gaps are to shrink further.
 
 **2026-12-03: the Gallica route is done — all 13 strong Paris gr. 74 folios are wired, as whole colour pages from the owner's own Gallica PDF (see that Session block). Gaps now: Matthew 13, Mark 6, Luke 5, John 2 (26, down from 39).** Still for the owner, from the same PDF (no new download needed; pages already extracted the same way): the four *medium* matches the 2026-11-02d B&W review set aside, now judgeable in colour — Matthew 17:24-27 fol. 35r (collectors and Peter at the gate, no fish), Matthew 22:15-22 fol. 44 (Pharisees and armed Herodians before the seated Christ), Mark 7:31-37 fol. 79v (the deaf-mute, Mark's own healing), John 3:1-21 fol. 171 (pl. 148b) (the bronze serpent beside a cross, John 3:14, Nicodemus not painted). Plus the card-thumbnail `focus` question and the `Greg.` whitelist question in that Session block.
 
@@ -476,9 +476,10 @@ block first for exactly what was checked and where each candidate failed.
 `185.199.10x.153` GitHub Pages addresses, the certificate is approved (expires 2026-12-27, GitHub
 renews it), `https_enforced` is already true, and `README.md` already names the URL. Steps 1–3 of
 the old list (DNS, HTTPS, README) are done. What's left needs the owner:
-4. **Google Search Console**: needs the live domain to verify against. Once it's up, the owner
-   adds the property and gives a future session the verification file/meta tag it generates, to
-   commit at the repo root the way `remtex.ca` has `google11ca6c32d9c55e41.html`.
+4. **Google Search Console — done (owner's screenshot, 2026-12-04).** URL-prefix property
+   `https://biblicon.ca/`, with performance data back to 2026-11-08 (22 impressions, 0 clicks over
+   3 months). No verification file, meta tag or DNS TXT record exists, so it was verified another
+   way, most likely through the GA4 tag. Don't add a verification file.
 5. **Google Analytics 4 — done, 2026-09-27h, property changed 2026-09-27i.** Wired into
    `index.html` and all four readers with Measurement ID `G-PHXD9JJ7JR`, its own standalone GA4
    property (not just a stream under anthonymaalouly.com's property — the owner asked for full
@@ -7703,5 +7704,6 @@ converging as of 2026-09-27g/h).
   John's 3 drifts pre-existing; the two new KJV flags (fol. 35r) are prose lead-ins to verbatim KJV.
   `story_check` (Mark) clean. `overlay.py` on all four: markers on their figures/lines (two nudged).
   Playwright on a local server: the four cards decode at 660px with focus applied, 0 console errors.
-- **Next.** See `## Next` (top entry).
+- **Next.** See `## Next` (top entry). Search Console turned out to be verified already (owner's
+  screenshot, same day); `## Next` item 4 updated.
 
