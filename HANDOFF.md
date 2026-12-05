@@ -479,7 +479,8 @@ the old list (DNS, HTTPS, README) are done. What's left needs the owner:
 4. **Google Search Console — done (owner's screenshot, 2026-12-04).** URL-prefix property
    `https://biblicon.ca/`, with performance data back to 2026-11-08 (22 impressions, 0 clicks over
    3 months). No verification file, meta tag or DNS TXT record exists, so it was verified another
-   way, most likely through the GA4 tag. Don't add a verification file.
+   way, most likely through the GA4 tag. Don't add a verification file. Owner submitted
+   `https://biblicon.ca/sitemap.xml` under Sitemaps the same day.
 5. **Google Analytics 4 — done, 2026-09-27h, property changed 2026-09-27i.** Wired into
    `index.html` and all four readers with Measurement ID `G-PHXD9JJ7JR`, its own standalone GA4
    property (not just a stream under anthonymaalouly.com's property — the owner asked for full
